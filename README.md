@@ -74,3 +74,7 @@ terraform destroy
 ```
 
 Review the proposed deletions before confirming. This permanently removes the managed infrastructure.
+
+## Support
+
+If this project helped you, [buy me a coffee](https://www.buymeacoffee.com/lynasovanna) ☕
